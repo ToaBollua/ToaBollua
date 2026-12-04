@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="490" viewBox="0 0 960 490" role="img" aria-label="toabollua@glitchpoint neofetch">
+<style>
+  .mono { font-family: "Fira Code", "JetBrains Mono", "Cascadia Code", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 13.5px; white-space: pre; }
+  .ascii { font-family: "Fira Code", "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 12.5px; white-space: pre; }
+  .title { fill: #5d7865; font-size: 12px; }
+  .user { fill: #00ff41; font-weight: 700; font-size: 15px; }
+  .at { fill: #5d7865; font-size: 15px; }
+  .host { fill: #00f3ff; font-weight: 700; font-size: 15px; }
+  .key { fill: #00ff41; font-weight: 700; }
+  .colon { fill: #5d7865; }
+  .val { fill: #dcebe0; }
+  .dim { fill: #5d7865; font-size: 11.5px; }
+  .warn { fill: #ff1e42; font-weight: 700; }
+</style>
+<rect x="1" y="1" width="958" height="488" rx="10" fill="#070b08" stroke="#1e3d28" stroke-width="1.5"/>
+<path d="M1,11 a10,10 0 0 1 10,-10 h938 a10,10 0 0 1 10,10 v24 h-958 z" fill="#0d1410"/>
+<line x1="1" y1="35" x2="959" y2="35" stroke="#1e3d28" stroke-width="1"/>
+<circle cx="22" cy="18" r="5.5" fill="#ff1e42" opacity="0.85"/>
+<circle cx="40" cy="18" r="5.5" fill="#ffbe3d" opacity="0.85"/>
+<circle cx="58" cy="18" r="5.5" fill="#00ff41" opacity="0.85"/>
+<text x="480" y="22" text-anchor="middle" class="mono title">toabollua@glitchpoint: ~ — neofetch</text>
+<text x="26" y="64" class="mono"><tspan fill="#00ff41">[toabollua@glitchpoint ~]$</tspan><tspan fill="#dcebe0"> neofetch</tspan></text>
+<text x="24" y="102" class="ascii" xml:space="preserve" fill="#00ff41">                   -`                   </text>
+<text x="24" y="119" class="ascii" xml:space="preserve" fill="#00ff41">                  .o+`                  </text>
+<text x="24" y="136" class="ascii" xml:space="preserve" fill="#00ff41">                 `ooo/                  </text>
+<text x="24" y="153" class="ascii" xml:space="preserve" fill="#00ff41">                `+oooo:                 </text>
+<text x="24" y="170" class="ascii" xml:space="preserve" fill="#00ff41">               `+oooooo:                </text>
+<text x="24" y="187" class="ascii" xml:space="preserve" fill="#00ff41">               -+oooooo+:               </text>
+<text x="24" y="204" class="ascii" xml:space="preserve" fill="#00ff41">             `/:-:++oooo+:              </text>
+<text x="24" y="221" class="ascii" xml:space="preserve" fill="#00ff41">            `/++++/+++++++:             </text>
+<text x="24" y="238" class="ascii" xml:space="preserve" fill="#00ff41">           `/++++++++++++++:            </text>
+<text x="24" y="255" class="ascii" xml:space="preserve" fill="#00ff41">          `/+++ooooooooooooo/`          </text>
+<text x="24" y="272" class="ascii" xml:space="preserve" fill="#00ff41">         ./ooosssso++osssssso+`         </text>
+<text x="24" y="289" class="ascii" xml:space="preserve" fill="#00ff41">        .oossssso-````/ossssss+`        </text>
+<text x="24" y="306" class="ascii" xml:space="preserve" fill="#00f3ff">       -osssssso.      :ssssssso.       </text>
+<text x="24" y="323" class="ascii" xml:space="preserve" fill="#00f3ff">      :osssssss/        osssso+++.      </text>
+<text x="24" y="340" class="ascii" xml:space="preserve" fill="#00f3ff">     /ossssssss/        +ssssooo/-      </text>
+<text x="24" y="357" class="ascii" xml:space="preserve" fill="#00f3ff">   `/ossssso+/:-        -:/+osssso+-    </text>
+<text x="24" y="374" class="ascii" xml:space="preserve" fill="#00f3ff">  `+sso+:-`                 `.-/+oso:   </text>
+<text x="24" y="391" class="ascii" xml:space="preserve" fill="#00f3ff"> `++:.                           `-/+/  </text>
+<text x="24" y="408" class="ascii" xml:space="preserve" fill="#00f3ff"> .`                                 `/  </text>
+<text x="175" y="452" text-anchor="middle" class="mono dim">NODE: 0xGL1TCH  //  STATUS: ONLINE</text>
+<text x="370" y="98" class="mono"><tspan class="user">toabollua</tspan><tspan class="at">@</tspan><tspan class="host">glitchpoint</tspan></text>
+<line x1="370" y1="108" x2="932" y2="108" stroke="#1e3d28" stroke-width="1" stroke-dasharray="4 3"/>
+<text y="130" class="mono"><tspan x="370" class="key">OS</tspan><tspan x="462" class="colon">:</tspan><tspan x="478" class="val">Arch Linux x86_64 (Hyprland)</tspan></text>
+<text y="150" class="mono"><tspan x="370" class="key">Host</tspan><tspan x="462" class="colon">:</tspan><tspan x="478" class="val">GlitchPoint Studios · Chile</tspan></text>
+<text y="170" class="mono"><tspan x="370" class="key">Role</tspan><tspan x="462" class="colon">:</tspan><tspan x="478" class="val">Creative Technologist &amp; Content Creator</tspan></text>
+<text y="190" class="mono"><tspan x="370" class="key">Entity</tspan><tspan x="462" class="colon">:</tspan><tspan x="478" class="val">H0P3  </tspan><tspan class="warn">[Containment: Degraded]</tspan></text>
+<line x1="370" y1="204" x2="932" y2="204" stroke="#1e3d28" stroke-width="1"/>
+<text y="224" class="mono"><tspan x="370" class="key">Languages</tspan><tspan x="462" class="colon">:</tspan><tspan x="478" class="val">Python, TypeScript, JS, Kotlin, C++, Bash</tspan></text>
+<text y="244" class="mono"><tspan x="370" class="key">Backend</tspan><tspan x="462" class="colon">:</tspan><tspan x="478" class="val">FastAPI, Django, Node.js, SQL, Redis</tspan></text>
+<text y="264" class="mono"><tspan x="370" class="key">Edge</tspan><tspan x="462" class="colon">:</tspan><tspan x="478" class="val">ESP32, Android Compose, Linux Ops</tspan></text>
+<line x1="370" y1="278" x2="932" y2="278" stroke="#1e3d28" stroke-width="1"/>
+<text y="298" class="mono"><tspan x="370" class="key">Visual</tspan><tspan x="462" class="colon">:</tspan><tspan x="478" class="val">Twitch/OBS Overlays, Custom 3D VRoid</tspan></text>
+<text y="318" class="mono"><tspan x="370" class="key">Custom</tspan><tspan x="462" class="colon">:</tspan><tspan x="478" class="val">Neocities Web, Web Ports, Discord Bots</tspan></text>
+<text y="338" class="mono"><tspan x="370" class="key">Gaming</tspan><tspan x="462" class="colon">:</tspan><tspan x="478" class="val">Showdown, Warframe, EVE Online</tspan></text>
+<line x1="370" y1="352" x2="932" y2="352" stroke="#1e3d28" stroke-width="1"/>
+<text y="372" class="mono"><tspan x="370" class="key">Hub</tspan><tspan x="462" class="colon">:</tspan><tspan x="478" fill="#00ff41">toabollua.github.io</tspan></text>
+<text y="392" class="mono"><tspan x="370" class="key">Breach</tspan><tspan x="462" class="colon">:</tspan><tspan x="478" fill="#00f3ff">glitchpoint.neocities.org</tspan><tspan class="dim">  [0xGL1TCH]</tspan></text>
+<text y="412" class="mono"><tspan x="370" class="key">Mail</tspan><tspan x="462" class="colon">:</tspan><tspan x="478" class="val">nanrique@proton.me</tspan></text>
+<g>
+  <rect x="370" y="434" width="28" height="14" fill="#162119"/>
+  <rect x="398" y="434" width="28" height="14" fill="#b91c1c"/>
+  <rect x="426" y="434" width="28" height="14" fill="#15803d"/>
+  <rect x="454" y="434" width="28" height="14" fill="#b45309"/>
+  <rect x="482" y="434" width="28" height="14" fill="#0369a1"/>
+  <rect x="510" y="434" width="28" height="14" fill="#7e22ce"/>
+  <rect x="538" y="434" width="28" height="14" fill="#0e7490"/>
+  <rect x="566" y="434" width="28" height="14" fill="#94a398"/>
+  <rect x="370" y="448" width="28" height="14" fill="#2d4233"/>
+  <rect x="398" y="448" width="28" height="14" fill="#ff1e42"/>
+  <rect x="426" y="448" width="28" height="14" fill="#00ff41"/>
+  <rect x="454" y="448" width="28" height="14" fill="#ffbe3d"/>
+  <rect x="482" y="448" width="28" height="14" fill="#38bdf8"/>
+  <rect x="510" y="448" width="28" height="14" fill="#c084fc"/>
+  <rect x="538" y="448" width="28" height="14" fill="#00f3ff"/>
+  <rect x="566" y="448" width="28" height="14" fill="#e6eee8"/>
+</g>
+</svg>
