@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 44" width="960" height="44" role="img" aria-label="Tech Stack">
+  <defs>
+    <linearGradient id="neon" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00ff41"/>
+      <stop offset="50%" stop-color="#00f3ff"/>
+      <stop offset="100%" stop-color="#00ff41"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .mono { font-family: "JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+  </style>
+  <rect x="2" y="4" width="956" height="36" rx="6" fill="#070d0a" stroke="url(#neon)" stroke-width="1.4"/>
+  <line x1="20" y1="22" x2="310" y2="22" stroke="url(#neon)" stroke-width="1.2" stroke-opacity="0.65"/>
+  <circle cx="318" cy="22" r="3" fill="#00ff41"/>
+  <text x="480" y="27" text-anchor="middle" class="mono" font-size="13.5" font-weight="700" letter-spacing="3" fill="#e6fff0">TECH STACK &amp; TOOLING</text>
+  <circle cx="642" cy="22" r="3" fill="#00f3ff"/>
+  <line x1="650" y1="22" x2="940" y2="22" stroke="url(#neon)" stroke-width="1.2" stroke-opacity="0.65"/>
+</svg>

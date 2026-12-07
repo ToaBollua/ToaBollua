@@ -47,13 +47,13 @@
 <text y="170" class="mono"><tspan x="370" class="key">Role</tspan><tspan x="462" class="colon">:</tspan><tspan x="478" class="val">Creative Technologist &amp; Content Creator</tspan></text>
 <text y="190" class="mono"><tspan x="370" class="key">Entity</tspan><tspan x="462" class="colon">:</tspan><tspan x="478" class="val">H0P3  </tspan><tspan class="warn">[Containment: Degraded]</tspan></text>
 <line x1="370" y1="204" x2="932" y2="204" stroke="#1e3d28" stroke-width="1"/>
-<text y="224" class="mono"><tspan x="370" class="key">Languages</tspan><tspan x="462" class="colon">:</tspan><tspan x="478" class="val">Python, TypeScript, JS, Kotlin, C++, Bash</tspan></text>
-<text y="244" class="mono"><tspan x="370" class="key">Backend</tspan><tspan x="462" class="colon">:</tspan><tspan x="478" class="val">FastAPI, Django, Node.js, SQL, Redis</tspan></text>
-<text y="264" class="mono"><tspan x="370" class="key">Edge</tspan><tspan x="462" class="colon">:</tspan><tspan x="478" class="val">ESP32, Android Compose, Linux Ops</tspan></text>
+<text y="224" class="mono"><tspan x="370" class="key">Shell</tspan><tspan x="462" class="colon">:</tspan><tspan x="478" class="val">bash · Wayland · Linux Ops · Docker</tspan></text>
+<text y="244" class="mono"><tspan x="370" class="key">Focus</tspan><tspan x="462" class="colon">:</tspan><tspan x="478" class="val">AI Agents, Microservices &amp; IoT Systems</tspan></text>
+<text y="264" class="mono"><tspan x="370" class="key">Edge</tspan><tspan x="462" class="colon">:</tspan><tspan x="478" class="val">ESP32 Hardware &amp; Android Jetpack Compose</tspan></text>
 <line x1="370" y1="278" x2="932" y2="278" stroke="#1e3d28" stroke-width="1"/>
 <text y="298" class="mono"><tspan x="370" class="key">Visual</tspan><tspan x="462" class="colon">:</tspan><tspan x="478" class="val">Twitch/OBS Overlays, Custom 3D VRoid</tspan></text>
 <text y="318" class="mono"><tspan x="370" class="key">Custom</tspan><tspan x="462" class="colon">:</tspan><tspan x="478" class="val">Neocities Web, Web Ports, Discord Bots</tspan></text>
-<text y="338" class="mono"><tspan x="370" class="key">Gaming</tspan><tspan x="462" class="colon">:</tspan><tspan x="478" class="val">Showdown, Warframe, EVE Online</tspan></text>
+<text y="338" class="mono"><tspan x="370" class="key">Status</tspan><tspan x="462" class="colon">:</tspan><tspan x="478" class="val">Building autonomous software &amp; QA</tspan></text>
 <line x1="370" y1="352" x2="932" y2="352" stroke="#1e3d28" stroke-width="1"/>
 <text y="372" class="mono"><tspan x="370" class="key">Hub</tspan><tspan x="462" class="colon">:</tspan><tspan x="478" fill="#00ff41">toabollua.github.io</tspan></text>
 <text y="392" class="mono"><tspan x="370" class="key">Breach</tspan><tspan x="462" class="colon">:</tspan><tspan x="478" fill="#00f3ff">glitchpoint.neocities.org</tspan><tspan class="dim">  [0xGL1TCH]</tspan></text>
